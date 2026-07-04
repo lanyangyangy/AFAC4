@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+*.zip
+.pytest_cache/
+.ruff_cache/
+
+output/
+graphrag_workspace_processed_mineru_vlm/cache/
+graphrag_workspace_processed_mineru_vlm/logs/
+graphrag_workspace_processed_mineru_vlm/output/
+graphrag/.venv/

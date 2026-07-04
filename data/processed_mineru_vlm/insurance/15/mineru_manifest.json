@@ -1,0 +1,12 @@
+{
+  "domain": "insurance",
+  "doc_id": "15",
+  "parts": [],
+  "markdown_files": [
+    "full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 3,
+  "char_count": 8887
+}

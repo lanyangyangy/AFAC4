@@ -1,0 +1,12 @@
+{
+  "domain": "regulatory",
+  "doc_id": "strict_v3_009_中国人民银行_国家金融监督管理总局_中国证券监督管理委员会令〔2025〕第11号（金融机构客户尽职调查和客户身份资料及交易记录保存管理办法）",
+  "parts": [],
+  "markdown_files": [
+    "full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 4,
+  "char_count": 13466
+}

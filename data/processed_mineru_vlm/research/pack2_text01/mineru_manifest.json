@@ -1,0 +1,12 @@
+{
+  "domain": "research",
+  "doc_id": "pack2_text01",
+  "parts": [],
+  "markdown_files": [
+    "full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 8,
+  "char_count": 25813
+}

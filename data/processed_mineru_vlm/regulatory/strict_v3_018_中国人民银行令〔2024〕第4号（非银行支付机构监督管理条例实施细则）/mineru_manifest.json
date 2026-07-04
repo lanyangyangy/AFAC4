@@ -1,0 +1,12 @@
+{
+  "domain": "regulatory",
+  "doc_id": "strict_v3_018_中国人民银行令〔2024〕第4号（非银行支付机构监督管理条例实施细则）",
+  "parts": [],
+  "markdown_files": [
+    "full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 5,
+  "char_count": 18112
+}

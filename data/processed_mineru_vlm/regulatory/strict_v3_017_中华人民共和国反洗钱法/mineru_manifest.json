@@ -1,0 +1,12 @@
+{
+  "domain": "regulatory",
+  "doc_id": "strict_v3_017_中华人民共和国反洗钱法",
+  "parts": [],
+  "markdown_files": [
+    "full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 3,
+  "char_count": 11189
+}

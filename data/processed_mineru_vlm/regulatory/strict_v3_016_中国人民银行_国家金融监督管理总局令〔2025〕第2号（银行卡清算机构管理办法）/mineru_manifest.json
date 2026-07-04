@@ -1,0 +1,12 @@
+{
+  "domain": "regulatory",
+  "doc_id": "strict_v3_016_中国人民银行_国家金融监督管理总局令〔2025〕第2号（银行卡清算机构管理办法）",
+  "parts": [],
+  "markdown_files": [
+    "full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 3,
+  "char_count": 10816
+}

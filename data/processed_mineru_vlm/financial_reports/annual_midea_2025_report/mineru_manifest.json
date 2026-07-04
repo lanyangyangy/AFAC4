@@ -1,0 +1,16 @@
+{
+  "domain": "financial_reports",
+  "doc_id": "annual_midea_2025_report",
+  "parts": [
+    "part_001",
+    "part_002"
+  ],
+  "markdown_files": [
+    "part_001/full.md",
+    "part_002/full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 151,
+  "char_count": 541868
+}

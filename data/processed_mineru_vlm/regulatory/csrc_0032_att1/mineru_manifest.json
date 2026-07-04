@@ -1,0 +1,14 @@
+{
+  "domain": "regulatory",
+  "doc_id": "csrc_0032_att1",
+  "parts": [
+    "part_001"
+  ],
+  "markdown_files": [
+    "part_001/full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 23,
+  "char_count": 80126
+}

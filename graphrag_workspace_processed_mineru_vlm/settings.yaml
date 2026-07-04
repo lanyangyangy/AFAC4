@@ -1,0 +1,106 @@
+completion_models:
+  default_completion_model:
+    model_provider: openai
+    model: qwen-plus
+    auth_method: api_key
+    api_key: ${GRAPHRAG_API_KEY}
+    api_base: ${GRAPHRAG_API_BASE}
+    retry:
+      type: exponential_backoff
+      max_retries: 3
+      base_delay: 2.0
+      max_delay: 30.0
+
+embedding_models: {}
+
+concurrent_requests: 4
+async_mode: threaded
+
+input:
+  type: jsonl
+  encoding: utf-8
+  file_pattern: ".*\\.jsonl$$"
+  id_column: id
+  title_column: title
+  text_column: text
+
+chunking:
+  type: tokens
+  size: 1200
+  overlap: 100
+  encoding_model: o200k_base
+  prepend_metadata:
+    - title
+    - domain
+    - source_path
+    - section_path
+
+input_storage:
+  type: file
+  base_dir: input
+
+output_storage:
+  type: file
+  base_dir: output
+
+reporting:
+  type: file
+  base_dir: logs
+
+cache:
+  type: json
+  storage:
+    type: file
+    base_dir: cache
+
+workflows:
+  - load_input_documents
+  - create_base_text_units
+  - create_final_documents
+  - extract_graph_zh_rules
+  - finalize_graph
+  - create_communities
+  - create_final_text_units
+  - create_community_reports_rules
+
+extract_graph:
+  completion_model_id: default_completion_model
+  entity_types:
+    - organization
+    - person
+    - financial_instrument
+    - financial_metric
+    - regulation
+    - event
+  max_gleanings: 0
+
+summarize_descriptions:
+  completion_model_id: default_completion_model
+  max_length: 500
+  max_input_tokens: 4000
+
+extract_claims:
+  enabled: false
+
+community_reports:
+  completion_model_id: default_completion_model
+  max_length: 2000
+  max_input_length: 8000
+
+cluster_graph:
+  max_cluster_size: 10
+  use_lcc: false
+
+snapshots:
+  graphml: true
+  embeddings: false
+  raw_graph: false
+
+local_search:
+  completion_model_id: default_completion_model
+
+global_search:
+  completion_model_id: default_completion_model
+
+basic_search:
+  completion_model_id: default_completion_model

@@ -1,0 +1,12 @@
+{
+  "domain": "regulatory",
+  "doc_id": "strict_v3_008_中国人民银行令〔2025〕第12号（金融机构客户受益所有人识别管理办法）",
+  "parts": [],
+  "markdown_files": [
+    "full.md"
+  ],
+  "full_md": "full.md",
+  "chunks_jsonl": "chunks.jsonl",
+  "chunk_count": 3,
+  "char_count": 10131
+}

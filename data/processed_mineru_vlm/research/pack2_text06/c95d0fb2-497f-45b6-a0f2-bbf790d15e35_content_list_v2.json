@@ -1,0 +1,5889 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "大化工周报：美伊谈判推进，油价下降带动化工品价格整体回落"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                48,
+                444,
+                950,
+                494
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "大化工首席证券分析师：陈淑娴，CFA"
+                    }
+                ]
+            },
+            "bbox": [
+                300,
+                601,
+                681,
+                638
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "执业证书编号：S0600523020004"
+                    }
+                ]
+            },
+            "bbox": [
+                337,
+                642,
+                645,
+                675
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "联系方式：chensx@dwzq.com.cn"
+                    }
+                ]
+            },
+            "bbox": [
+                334,
+                679,
+                647,
+                714
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "石化化工证券分析师：周少玟"
+                    }
+                ]
+            },
+            "bbox": [
+                341,
+                761,
+                641,
+                800
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "执业证书编号：S0600525070005"
+                    }
+                ]
+            },
+            "bbox": [
+                337,
+                801,
+                644,
+                835
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "联系方式：zhoushm@dwzq.com.cn"
+                    }
+                ]
+            },
+            "bbox": [
+                325,
+                840,
+                656,
+                874
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2026年4月19日"
+                    }
+                ]
+            },
+            "bbox": [
+                416,
+                920,
+                563,
+                951
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "请务必阅读正文之后的免责声明部分"
+                    }
+                ]
+            },
+            "bbox": [
+                750,
+                966,
+                988,
+                990
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "证券研究报告"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                44,
+                198,
+                87
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                779,
+                40,
+                979,
+                98
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "投资要点"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                66,
+                141,
+                107
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "◼ 【本周观点】本周美伊谈判释放缓和信号，油价下滑，带动化工品价格整体回落。4月17日，伊朗有条件开放霍尔木兹海峡；4月18日，伊朗正式拒绝新一轮会谈，谈判再度停滞，关注后续地缘关系进展。从油价具体影响投资的角度来看，若油价上涨，油气及替代路线企业有望受益；若油价下跌，下游原油加工和基础化工中下游加工企业有望受益。"
+                    }
+                ]
+            },
+            "bbox": [
+                12,
+                144,
+                983,
+                246
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "◼ 【本周重要事件】"
+                    }
+                ]
+            },
+            "bbox": [
+                13,
+                266,
+                166,
+                292
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1）行业："
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                314,
+                80,
+                340
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 2026年4月16日，伊朗已暂停所有石化产品出口，以确保本月初以色列袭击后国内供应减少情况下的内需保障。"
+                    }
+                ]
+            },
+            "bbox": [
+                12,
+                362,
+                779,
+                390
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 2026年4月16日，依照《危险化学品安全管理条例》有关规定，中华人民共和国应急管理部等十部门将2-硝基-3-甲基苯甲酸等五种化学品纳入《危险化学品目录（2015版）》。"
+                    }
+                ]
+            },
+            "bbox": [
+                12,
+                409,
+                980,
+                474
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2）公司：2026年4月16日，东方盛虹的控股股东江苏盛虹科技股份有限公司及其一致行动人盛虹苏州（集团）有限公司计划自公告披露日起6个月内，以集中竞价、大宗交易等方式增持公司A股股份，本次合计增持金额不低于9.8亿元，不超过19.6亿元。本次增持是基于对公司未来持续稳定发展的坚定信心及对公司长期投资价值的认可。"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                494,
+                984,
+                596
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "◼ 【本周跟踪标的】"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                614,
+                165,
+                642
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1）涨幅前五：宝丽迪（+74.3%）、东方盛虹（+8.7%）、万凯新材（+6.5%）、一诺威（+4.5%）、海油工程（+4.0%）；"
+                    }
+                ]
+            },
+            "bbox": [
+                12,
+                662,
+                859,
+                690
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2）跌幅前五：亚钾国际（-12.6%）、扬农化工（-11.2%）、华鲁恒升（-8.8%）、荣盛石化（-7.8%）、浙江医药（-7.8%）。"
+                    }
+                ]
+            },
+            "bbox": [
+                12,
+                711,
+                873,
+                738
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【相关上市公司】万华化学、宝丰能源、卫星化学、华鲁恒升、新和成、安迪苏、扬农化工、江山股份、国光股份、兴发集团、云天化、川恒股份、新安股份、东岳硅材、博源化工、华峰化学、新乡化纤。"
+                    }
+                ]
+            },
+            "bbox": [
+                12,
+                805,
+                984,
+                870
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "◼ 【风险提示】1）项目实施进度不及预期；2）宏观经济增速下滑，导致需求复苏弱于预期；3）地缘风险演化导致原材料价格波动；4）行业产能发生重大变化；5）统计口径及计算误差。"
+                    }
+                ]
+            },
+            "bbox": [
+                13,
+                890,
+                975,
+                953
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "2"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                979,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1. 大化工股价及重点数据汇总\n2. 大化工各行业数据跟踪\n3. 风险提示"
+                    }
+                ]
+            },
+            "bbox": [
+                401,
+                377,
+                920,
+                638
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/2685011d6df732d5c5ed698b423a69f003502d37b837fd36740156098c1136c5.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                70,
+                209,
+                306,
+                900
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "目录"
+                    }
+                ]
+            },
+            "bbox": [
+                27,
+                68,
+                86,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                977,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/ea9169045dc9f54200e398f045da2ea9b66ecaa8fc0849708acb30fd45b5d084.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                70,
+                209,
+                306,
+                900
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1. 大化工股价及重点数据汇总"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                404,
+                453,
+                700,
+                488
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 1.1 大化工股价汇总"
+                    }
+                ]
+            },
+            "bbox": [
+                366,
+                548,
+                559,
+                575
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 1.2 大化工重点数据汇总"
+                    }
+                ]
+            },
+            "bbox": [
+                366,
+                609,
+                597,
+                638
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "目录"
+                    }
+                ]
+            },
+            "bbox": [
+                27,
+                68,
+                86,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "4"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                974,
+                979,
+                998
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.1 大化工股价汇总"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                26,
+                64,
+                277,
+                109
+            ]
+        },
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/97e06985080deffa2334cc3af8d514648286df4d8469e7bf56bab429d341943a.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td>板块</td><td>子板块</td><td>序号</td><td>股票代码</td><td>公司名称</td><td>2026年4月17日市值(亿RMB)</td><td>周涨跌幅</td><td>月涨跌幅</td><td>城市</td></tr><tr><td rowspan=\"15\">石化</td><td rowspan=\"6\">三桶油</td><td rowspan=\"2\">1</td><td>601857.SH</td><td>中国石油</td><td>21102</td><td>-4.7%</td><td>-4.1%</td><td>北京</td></tr><tr><td>0857.HK</td><td>中国石油股份</td><td>17158</td><td>-0.7%</td><td>1.0%</td><td>北京</td></tr><tr><td rowspan=\"2\">2</td><td>600028.SH</td><td>中国石化</td><td>6723</td><td>-4.8%</td><td>-11.0%</td><td>北京</td></tr><tr><td>0386.HK</td><td>中国石油化工股份</td><td>4836</td><td>-1.5%</td><td>-4.6%</td><td>北京</td></tr><tr><td rowspan=\"2\">3</td><td>600938.SH</td><td>中国海油</td><td>17748</td><td>-2.5%</td><td>-7.7%</td><td>北京</td></tr><tr><td>0883.HK</td><td>中国海洋石油</td><td>11246</td><td>1.2%</td><td>-6.3%</td><td>北京</td></tr><tr><td rowspan=\"3\">油服</td><td>4</td><td>601808.SH</td><td>中海油服</td><td>728</td><td>-2.9%</td><td>-14.2%</td><td>北京</td></tr><tr><td>5</td><td>600968.SH</td><td>海油发展</td><td>431</td><td>-3.2%</td><td>-10.2%</td><td>北京</td></tr><tr><td>6</td><td>600583.SH</td><td>海油工程</td><td>310</td><td>4.0%</td><td>-0.1%</td><td>北京</td></tr><tr><td rowspan=\"6\">大炼化</td><td>7</td><td>600346.SH</td><td>恒力石化</td><td>1642</td><td>-0.4%</td><td>5.8%</td><td>大连</td></tr><tr><td>8</td><td>002493.SZ</td><td>荣盛石化</td><td>1165</td><td>-7.8%</td><td>-9.2%</td><td>杭州</td></tr><tr><td>9</td><td>000301.SZ</td><td>东方盛虹</td><td>805</td><td>8.7%</td><td>7.4%</td><td>苏州</td></tr><tr><td>10</td><td>601233.SH</td><td>桐昆股份</td><td>467</td><td>0.7%</td><td>2.3%</td><td>桐乡</td></tr><tr><td>11</td><td>603225.SH</td><td>新凤鸣</td><td>281</td><td>-5.8%</td><td>-1.9%</td><td>桐乡</td></tr><tr><td>12</td><td>000703.SZ</td><td>恒逸石化</td><td>577</td><td>-3.1%</td><td>30.6%</td><td>杭州</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                0,
+                274,
+                1000,
+                720
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，东吴证券研究所。注：月涨跌幅区间为近30日，港元汇率为2026年4月17日的0.88"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                974,
+                586,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "5"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                979,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.1 大化工股价汇总"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                26,
+                64,
+                276,
+                109
+            ]
+        },
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/773d534657f3c190cca9f08d5c45ad82ef41a041f161ef4bcfd0bd118d73eecc.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td>板块</td><td>子板块</td><td>序号</td><td>股票代码</td><td>公司名称</td><td>2026年4月17日市值(亿RMB)</td><td>周涨跌幅</td><td>月涨跌幅</td><td>城市</td></tr><tr><td rowspan=\"34\">化工</td><td rowspan=\"5\">聚氨酯</td><td>13</td><td>600309.SH</td><td>万华化学</td><td>2748</td><td>0.2%</td><td>9.5%</td><td>烟台</td></tr><tr><td>14</td><td>002064.SZ</td><td>华峰化学</td><td>535</td><td>-2.7%</td><td>3.4%</td><td>温州</td></tr><tr><td>15</td><td>600230.SH</td><td>沧州大化</td><td>80</td><td>-6.4%</td><td>-0.3%</td><td>沧州</td></tr><tr><td>16</td><td>301518.SZ</td><td>长华化学</td><td>61</td><td>3.7%</td><td>-1.0%</td><td>苏州</td></tr><tr><td>17</td><td>920261.BJ</td><td>一诺威</td><td>43</td><td>4.5%</td><td>-2.9%</td><td>淄博</td></tr><tr><td rowspan=\"3\">聚烯烃</td><td>18</td><td>600989.SH</td><td>宝丰能源</td><td>2035</td><td>-6.3%</td><td>-15.8%</td><td>宁夏</td></tr><tr><td>19</td><td>002648.SZ</td><td>卫星化学</td><td>923</td><td>-5.0%</td><td>5.4%</td><td>嘉兴</td></tr><tr><td>20</td><td>002221.SZ</td><td>东华能源</td><td>126</td><td>-0.1%</td><td>-14.0%</td><td>南京</td></tr><tr><td rowspan=\"10\">食品添加剂</td><td>21</td><td>002001.SZ</td><td>新和成</td><td>1112</td><td>-1.9%</td><td>2.6%</td><td>绍兴</td></tr><tr><td>22</td><td>600216.SH</td><td>浙江医药</td><td>143</td><td>-7.8%</td><td>-6.6%</td><td>绍兴</td></tr><tr><td>23</td><td>600299.SH</td><td>安迪苏</td><td>433</td><td>-0.2%</td><td>-1.7%</td><td>北京</td></tr><tr><td>24</td><td>301220.SZ</td><td>亚香股份</td><td>45</td><td>0.6%</td><td>-14.8%</td><td>苏州</td></tr><tr><td>25</td><td>600873.SH</td><td>梅花生物</td><td>305</td><td>-1.0%</td><td>-12.9%</td><td>廊坊</td></tr><tr><td>26</td><td>0546.HK</td><td>阜丰集团</td><td>156</td><td>3.3%</td><td>-17.3%</td><td>青岛</td></tr><tr><td>27</td><td>600866.SH</td><td>星湖科技</td><td>115</td><td>-1.1%</td><td>-11.2%</td><td>广东</td></tr><tr><td>28</td><td>688639.SH</td><td>华恒生物</td><td>70</td><td>-1.8%</td><td>-18.1%</td><td>合肥</td></tr><tr><td>29</td><td>002597.SZ</td><td>金禾实业</td><td>129</td><td>-4.7%</td><td>-4.3%</td><td>滁州</td></tr><tr><td>30</td><td>605016.SH</td><td>百龙创园</td><td>110</td><td>-6.3%</td><td>8.8%</td><td>德州</td></tr><tr><td rowspan=\"6\">化肥</td><td>31</td><td>600426.SH</td><td>华鲁恒升</td><td>750</td><td>-8.8%</td><td>-5.3%</td><td>德州</td></tr><tr><td>32</td><td>002274.SZ</td><td>华昌化工</td><td>59</td><td>-2.7%</td><td>-11.1%</td><td>苏州</td></tr><tr><td>33</td><td>600096.SH</td><td>云天化</td><td>608</td><td>0.2%</td><td>-14.8%</td><td>昆明</td></tr><tr><td>34</td><td>002895.SZ</td><td>川恒股份</td><td>225</td><td>-6.9%</td><td>-4.7%</td><td>成都</td></tr><tr><td>35</td><td>000893.SZ</td><td>亚钾国际</td><td>502</td><td>-12.6%</td><td>-9.6%</td><td>广州</td></tr><tr><td>36</td><td>002545.SZ</td><td>东方铁塔</td><td>269</td><td>-4.7%</td><td>-8.8%</td><td>胶州</td></tr><tr><td rowspan=\"3\">农药</td><td>37</td><td>600486.SH</td><td>扬农化工</td><td>290</td><td>-11.2%</td><td>-6.6%</td><td>扬州</td></tr><tr><td>38</td><td>300261.SZ</td><td>雅本化学</td><td>59</td><td>-3.2%</td><td>-15.1%</td><td>上海</td></tr><tr><td>39</td><td>002749.SZ</td><td>国光股份</td><td>61</td><td>-1.2%</td><td>-3.7%</td><td>成都</td></tr><tr><td rowspan=\"2\">氯碱</td><td>40</td><td>002092.SZ</td><td>中泰化学</td><td>162</td><td>-7.1%</td><td>-20.6%</td><td>新疆</td></tr><tr><td>41</td><td>601678.SH</td><td>滨化股份</td><td>104</td><td>1.0%</td><td>-4.2%</td><td>滨州</td></tr><tr><td rowspan=\"3\">纯碱</td><td>42</td><td>000683.SZ</td><td>博源化工</td><td>314</td><td>-4.7%</td><td>-2.8%</td><td>鄂尔多斯</td></tr><tr><td>43</td><td>600409.SH</td><td>三友化工</td><td>144</td><td>-4.3%</td><td>-9.6%</td><td>唐山</td></tr><tr><td>44</td><td>000822.SZ</td><td>山东海化</td><td>53</td><td>-0.8%</td><td>-12.3%</td><td>潍坊</td></tr><tr><td rowspan=\"2\">钛白粉</td><td>45</td><td>002601.SZ</td><td>龙佰集团</td><td>422</td><td>0.4%</td><td>-5.9%</td><td>河南</td></tr><tr><td>46</td><td>002145.SZ</td><td>中核钛白</td><td>178</td><td>2.6%</td><td>-11.0%</td><td>甘肃</td></tr><tr><td rowspan=\"4\">新材料</td><td>高端改性塑料</td><td>47</td><td>301003.SZ</td><td>江苏博云</td><td>51</td><td>1.4%</td><td>1.0%</td><td>苏州</td></tr><tr><td>水溶性高分子</td><td>48</td><td>688350.SH</td><td>富淼科技</td><td>42</td><td>4.0%</td><td>3.0%</td><td>苏州</td></tr><tr><td>COFs树脂材料</td><td>49</td><td>300905.SZ</td><td>宝丽迪</td><td>99</td><td>74.3%</td><td>74.1%</td><td>苏州</td></tr><tr><td>机器人材料</td><td>50</td><td>301216.SZ</td><td>万凯新材</td><td>171</td><td>6.5%</td><td>12.0%</td><td>海宁</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                102,
+                151,
+                918,
+                946
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，东吴证券研究所。注：月涨跌幅区间为近30日，港元汇率为2026年4月17日的0.88"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                974,
+                586,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "6"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                974,
+                979,
+                998
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.1 大化工股价汇总：石油石化（申万）PE/PB Bands"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                26,
+                64,
+                705,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/ebceb6a6a9fa53d7ec36af05beb2b495050edb5ac0e0d07b1b5bba72f46cabf5.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": [
+                    {
+                        "type": "text",
+                        "content": "石油石化(申万)801960.SI 2912.40 -1.09% PE/PB Bands"
+                    }
+                ]
+            },
+            "bbox": [
+                151,
+                144,
+                859,
+                538
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/10e9c6b1fd0ca3b38177c18f84c1a376c2302f780601c0306166ed6f72af79f8.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                151,
+                612,
+                855,
+                946
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "7"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                974,
+                980,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.1 大化工股价汇总：基础化工（申万） PE/PB Bands"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                26,
+                64,
+                713,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/3e15a6e3b1f823ff8591ffdddf88e7a2fb2e1dc00957b0fbc50c5cf53df6ecb1.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": [
+                    {
+                        "type": "text",
+                        "content": "基础化工(申万)801030.SI 4873.56 -0.21% PE/PB Bands"
+                    }
+                ]
+            },
+            "bbox": [
+                145,
+                137,
+                854,
+                525
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/118953d83c74c89e7a8bd8349ff4009a1402cb84c9496872739e8af04ff43bd0.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                587,
+                850,
+                950
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "8"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                974,
+                979,
+                998
+            ]
+        }
+    ],
+    [
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/ea180f0eb9f41386d4e90291c3bfae33a9d2256e0668bea5b553cbf59db0cc4d.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td colspan=\"13\">油价及国内外大炼化价差</td></tr><tr><td rowspan=\"3\">国际原油</td><td>品种</td><td>本周均价</td><td>环比变化</td><td>环比涨跌幅</td><td>同比涨跌幅</td><td>单位</td><td>本周均价</td><td>环比变化</td><td>环比涨跌幅</td><td>同比涨跌幅</td><td colspan=\"2\">单位</td></tr><tr><td>布伦特</td><td>96.8</td><td>-6.7</td><td>-6.5%</td><td>48.0%</td><td>美元/桶</td><td>4903</td><td>-293.3</td><td>-5.6%</td><td>42.4%</td><td colspan=\"2\">元/吨</td></tr><tr><td>WTI</td><td>94.1</td><td>-11.5</td><td>-10.9%</td><td>51.5%</td><td>美元/桶</td><td>4731</td><td>-591.5</td><td>-11.1%</td><td>44.2%</td><td colspan=\"2\">元/吨</td></tr><tr><td rowspan=\"2\">炼化价差测算</td><td>炼化项目</td><td>本周价差</td><td>环比变化</td><td>环比涨跌幅</td><td>同比涨跌幅</td><td>炼化项目</td><td>本周价差</td><td>环比变化</td><td>环比涨跌幅</td><td>同比涨跌幅</td><td colspan=\"2\">单位</td></tr><tr><td>国内炼化项目</td><td>2519</td><td>395</td><td>18.6%</td><td>-7.4%</td><td>国外炼化项目</td><td>3835</td><td>(20)</td><td>-0.5%</td><td>310.0%</td><td colspan=\"2\">元/吨</td></tr><tr><td colspan=\"13\">聚酯板块</td></tr><tr><td rowspan=\"5\">聚酯上游</td><td>产品</td><td>本周均价</td><td>环比变化</td><td>本周价差</td><td>环比变化</td><td>单位</td><td>库存/万吨</td><td>环比变化</td><td>开工率</td><td>环比变化</td><td>产销率</td><td>环比变化</td></tr><tr><td>PX</td><td>1210</td><td>-24</td><td>503</td><td>25</td><td>美元/吨</td><td>/</td><td>/</td><td>85.0%</td><td>-0.4%</td><td>/</td><td>/</td></tr><tr><td>MEG</td><td>5003</td><td>-270</td><td>100</td><td>23</td><td>元/吨</td><td>87.1</td><td>-4.9</td><td>61.1%</td><td>-1.4%</td><td>/</td><td>/</td></tr><tr><td>产品</td><td>本周均价</td><td>环比变化</td><td>单吨净利润</td><td>环比变化</td><td>单位</td><td>库存天数/天</td><td>环比变化</td><td>开工率</td><td>环比变化</td><td>产销率</td><td>环比变化</td></tr><tr><td>PTA</td><td>6403</td><td>-279</td><td>-282</td><td>-93</td><td>元/吨</td><td>5.5</td><td>-0.1</td><td>77.5%</td><td>-2.4%</td><td>/</td><td>/</td></tr><tr><td rowspan=\"4\">涤纶长丝</td><td>产品</td><td>本周均价</td><td>环比变化</td><td>单吨净利润</td><td>环比变化</td><td>单位</td><td>库存天数/天</td><td>环比变化</td><td>开工率</td><td>环比变化</td><td>产销率</td><td>环比变化</td></tr><tr><td>POY</td><td>9107</td><td>-164</td><td>498</td><td>111</td><td>元/吨</td><td>28.5</td><td>1.8</td><td rowspan=\"3\">85.1%</td><td rowspan=\"3\">-0.8%</td><td rowspan=\"3\">30.6%</td><td rowspan=\"3\">-14.6%</td></tr><tr><td>FDY</td><td>9429</td><td>-93</td><td>445</td><td>158</td><td>元/吨</td><td>32.0</td><td>1.3</td></tr><tr><td>DTY</td><td>10300</td><td>-121</td><td>426</td><td>139</td><td>元/吨</td><td>32.3</td><td>1.4</td></tr><tr><td rowspan=\"2\">短纤&amp;瓶片</td><td>涤纶短纤</td><td>8014</td><td>-219</td><td>(62)</td><td>75</td><td>元/吨</td><td>11.7</td><td>0.5</td><td>83.9%</td><td>-0.9%</td><td>56.2%</td><td>2.9%</td></tr><tr><td>聚酯瓶片</td><td>8501</td><td>-102</td><td>395</td><td>153</td><td>元/吨</td><td>/</td><td>/</td><td>/</td><td>/</td><td>/</td><td>/</td></tr><tr><td>聚酯下游</td><td>织布</td><td colspan=\"5\">/</td><td>19.3</td><td>(0.1)</td><td>52.7%</td><td>-0.4%</td><td>/</td><td>/</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                0,
+                251,
+                1000,
+                744
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "1.2 大化工重点数据汇总"
+                    }
+                ]
+            },
+            "bbox": [
+                26,
+                66,
+                331,
+                109
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，Bloomberg，百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                974,
+                366,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "9"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                974,
+                979,
+                998
+            ]
+        }
+    ],
+    [
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/6762b7dc90d5597cd7060fd567adf5c17e0e198c194d73ee34d714ffd95181e0.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td rowspan=\"2\">板块</td><td rowspan=\"2\">产品</td><td colspan=\"2\">价格</td><td rowspan=\"2\">周度涨跌幅</td><td rowspan=\"2\">单位</td></tr><tr><td>2026/4/17</td><td>2026/4/10</td></tr><tr><td rowspan=\"4\">聚氨酯</td><td>纯MDI</td><td>25000</td><td>25500</td><td>-2.0%</td><td>元/吨</td></tr><tr><td>聚合MDI</td><td>19000</td><td>20500</td><td>-7.3%</td><td>元/吨</td></tr><tr><td>TDI</td><td>18700</td><td>20038</td><td>-6.7%</td><td>元/吨</td></tr><tr><td>己二酸</td><td>9800</td><td>10500</td><td>-6.7%</td><td>元/吨</td></tr><tr><td rowspan=\"2\">聚烯烃</td><td>聚乙烯</td><td>9490</td><td>9500</td><td>-0.1%</td><td>元/吨</td></tr><tr><td>聚丙烯</td><td>9150</td><td>9400</td><td>-2.7%</td><td>元/吨</td></tr><tr><td rowspan=\"8\">农业</td><td>草甘膦</td><td>34294</td><td>34294</td><td>0.0%</td><td>元/吨</td></tr><tr><td>草铵膦</td><td>46000</td><td>46000</td><td>0.0%</td><td>元/吨</td></tr><tr><td>菊酯</td><td>13</td><td>13</td><td>0.0%</td><td>万元/吨</td></tr><tr><td>尿素</td><td>1910</td><td>1900</td><td>0.5%</td><td>元/吨</td></tr><tr><td>磷酸一铵</td><td>4001</td><td>3955</td><td>1.2%</td><td>元/吨</td></tr><tr><td>磷酸二铵</td><td>3968</td><td>3968</td><td>0.0%</td><td>元/吨</td></tr><tr><td>钾肥</td><td>3240</td><td>3245</td><td>-0.2%</td><td>元/吨</td></tr><tr><td>复合肥</td><td>3500</td><td>3500</td><td>0.0%</td><td>元/吨</td></tr><tr><td rowspan=\"6\">食品添加剂</td><td>维生素A</td><td>116.5</td><td>117.5</td><td>-0.9%</td><td>元/千克</td></tr><tr><td>维生素E</td><td>116.5</td><td>117.5</td><td>-0.9%</td><td>元/千克</td></tr><tr><td>固体蛋氨酸</td><td>52.0</td><td>52.0</td><td>0.0%</td><td>元/千克</td></tr><tr><td>液体蛋氨酸</td><td>36.0</td><td>35.5</td><td>1.4%</td><td>元/千克</td></tr><tr><td>赖氨酸</td><td>8.5</td><td>8.6</td><td>-1.2%</td><td>元/千克</td></tr><tr><td>苏氨酸</td><td>10.4</td><td>10.4</td><td>0.0%</td><td>元/千克</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                0,
+                244,
+                484,
+                750
+            ]
+        },
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/41359fb5353d5731cd207e244cce4ae24f33e6bf17dfed2a2aa6715c74cb3938.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td rowspan=\"2\">板块</td><td rowspan=\"2\">产品</td><td colspan=\"2\">价格</td><td rowspan=\"2\">周度涨跌幅</td><td rowspan=\"2\">单位</td></tr><tr><td>2026/4/17</td><td>2026/4/10</td></tr><tr><td rowspan=\"6\">磷化工</td><td>磷矿石</td><td>1011</td><td>1011</td><td>0.0%</td><td>元/吨</td></tr><tr><td>黄磷</td><td>30000</td><td>29000</td><td>3.4%</td><td>元/吨</td></tr><tr><td>硫磺</td><td>6254</td><td>6420</td><td>-2.6%</td><td>元/吨</td></tr><tr><td>磷酸铁</td><td>12660</td><td>12450</td><td>1.7%</td><td>元/吨</td></tr><tr><td>磷酸铁锂</td><td>60872</td><td>56300</td><td>8.1%</td><td>元/吨</td></tr><tr><td>六氟磷酸锂</td><td>95000</td><td>98000</td><td>-3.1%</td><td>元/吨</td></tr><tr><td rowspan=\"4\">化纤</td><td>氨纶</td><td>27100</td><td>26100</td><td>3.8%</td><td>元/吨</td></tr><tr><td>PA6</td><td>13600</td><td>13900</td><td>-2.2%</td><td>元/吨</td></tr><tr><td>粘胶长丝</td><td>44500</td><td>44500</td><td>0.0%</td><td>元/吨</td></tr><tr><td>粘胶短纤</td><td>13750</td><td>13550</td><td>1.5%</td><td>元/吨</td></tr><tr><td rowspan=\"4\">地产化工品</td><td>纯碱(重质)</td><td>1180</td><td>1200</td><td>-1.7%</td><td>元/吨</td></tr><tr><td>钛白粉</td><td>15600</td><td>15600</td><td>0.0%</td><td>元/吨</td></tr><tr><td>PVC</td><td>6200</td><td>6883</td><td>-9.9%</td><td>元/吨</td></tr><tr><td>烧碱</td><td>904</td><td>921</td><td>-1.8%</td><td>元/吨</td></tr><tr><td rowspan=\"3\">新材料</td><td>有机硅DMC</td><td>14600</td><td>14500</td><td>0.7%</td><td>元/吨</td></tr><tr><td>PA66</td><td>22500</td><td>23500</td><td>-4.3%</td><td>元/吨</td></tr><tr><td>碳纤维</td><td>73.0</td><td>73.0</td><td>0.0%</td><td>元/千克</td></tr><tr><td rowspan=\"3\">其他化工品</td><td>草酸</td><td>4405</td><td>4405</td><td>0.0%</td><td>元/吨</td></tr><tr><td>辛醇</td><td>9300</td><td>9200</td><td>1.1%</td><td>元/吨</td></tr><tr><td>丙烯酸丁酯</td><td>11750</td><td>12250</td><td>-4.1%</td><td>元/吨</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                502,
+                246,
+                1000,
+                750
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "1.2 大化工重点数据汇总"
+                    }
+                ]
+            },
+            "bbox": [
+                27,
+                64,
+                331,
+                109
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，Bloomberg，百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                974,
+                366,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "10"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "目录"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                27,
+                68,
+                87,
+                107
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/94e71eea9926542c9970147cff881df89743533ac3494c8f19447f6d9fad222f.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                54,
+                190,
+                290,
+                881
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 大化工重点数据跟踪"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                372,
+                179,
+                606,
+                214
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "- 2.1 大炼化：原油/石脑油/PX/PTA/MEG\n- 2.2 聚酯：涤纶长丝/短纤/瓶片\n- 2.3 聚氨酯：MDI/TDI/己二酸/聚醚/TPU\n- 2.4 聚烯烃：油煤气路线对比\n- 2.5 农业：农药、化肥\n- 2.6 食品添加剂：维生素、氨基酸\n- 2.7 磷化工：磷矿石/硫磺/黄磷/磷酸/磷酸铁/磷酸铁锂/6F\n- 2.8 化纤：氨纶、己内酰胺/锦纶、粘胶长丝/短纤\n- 2.9 地产化工品：钛白粉/纯碱/烧碱/PVC\n- 2.10 新材料：有机硅/多晶硅、EVA/POE、PA66、碳纤维\n- 2.11 其他化工品：草酸、辛醇、DMF、醋酸、丙烯酸及酯、ABS、MMA"
+                    }
+                ]
+            },
+            "bbox": [
+                340,
+                270,
+                972,
+                931
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "11"
+                    }
+                ]
+            },
+            "bbox": [
+                965,
+                972,
+                988,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1 大炼化：原油/石脑油"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                66,
+                344,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/afc35eb2a4ba0c3da1876980b99db7c717c075c350c09bfed3034419839f6c1c.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "原油、PX价格及价差（美元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                48,
+                172,
+                431,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7905583acf12f12774d9d1b0f827b5a4179225b230de04176b4274b0c4f241f5.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "石脑油、PX价格及价差（美元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                513,
+                172,
+                915,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/b29de7b87453de4a86b38011c2941faa5d2988f7ef43fa3d2a3736ab9c033485.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "国内大炼化项目周度价差（美元/桶，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                27,
+                609,
+                416,
+                914
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/255d7c08cb016889cb69b6a75e69e714e267f13f7e277d6de1bb2cbe6ab0813f.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "国外大炼化项目周度价差（美元/桶，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                538,
+                609,
+                923,
+                907
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                974,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "12"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1 大炼化：PX/PTA/MEG"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                66,
+                376,
+                107
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/9cdc18a143b3d3ecb58f22def6f0543a08ca5f5e52b2d984db6f38b37c08944b.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "PX、PTA价格及PTA单吨净利润（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                25,
+                181,
+                427,
+                503
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7884611f0b875460c35394104dc47b866b5a6024a3ddc10ffb1c8bc5bd125a24.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "PTA库存（天）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                556,
+                179,
+                927,
+                503
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/0f7947024c68e1232cfb53663d5147eb2c0d9efcfaf75d64af2e012e13d68f26.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "PX、PTA和MEG开工率（%）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                25,
+                612,
+                416,
+                940
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7059947975e206bd63b088a30b6982c2bf48c82f50f1870fcc03f6a73134535a.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "MEG价格和华东MEG库存（元/吨，万吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                541,
+                612,
+                959,
+                933
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                975,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "13"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                988,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2 聚酯：涤纶长丝"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                66,
+                276,
+                107
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7c4e581d9aedce4129f43d9ef7089a2dd38f9aa77ac288cb410b2c8de2a8a3d4.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "POY价格及POY单吨净利润（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                20,
+                177,
+                445,
+                525
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/5c6e7f1b9190bf39392ddf6e0c3830cc06387086293c1e8fd0c393651cf8fe3c.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "0.86吨PTA +1吨POY净利润（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                552,
+                175,
+                934,
+                529
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/35c652fedac63593695f9aa2d494ac7c9ebf4c33ca2a5d6dc170cf39928de023.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FDY价格及FDY单吨净利润（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                12,
+                596,
+                444,
+                944
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/970909b057269017af68c32b9a85123091fa4ff0ab6bb0c095bec773e9fbf32c.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "0.86吨PTA +1吨FDY净利润（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                552,
+                598,
+                944,
+                940
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                975,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "14"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2 聚酯：涤纶长丝"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                26,
+                66,
+                276,
+                107
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/6ae3adfda2fd5471ef91d2d186810f1d747f3a49d1cac18bc605feebb3f8b4bb.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "DTY价格及DTY单吨净利润（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                34,
+                179,
+                450,
+                512
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7f40581179d51204d976a93ced73e3f20ee353e970c779ff23bbbb6da40f4ebf.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "0.86吨PTA +1吨DTY净利润（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                552,
+                185,
+                934,
+                503
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/fcd1f9026ae132ef03f58da3fa1ce30503783574ec04749b826d29510c4331f5.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "江浙地区涤纶长丝产销率（%）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                25,
+                596,
+                400,
+                920
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/8758346e9ee5d9034694d9b2837c233d4f93ceac2d2cf274fb8e96946decee2d.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "涤纶长丝产销率全年分布（农历、%）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                551,
+                607,
+                938,
+                946
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                975,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "15"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/23e9eebef981c6aca081c4af1233033b421371ca15a29975d3003f1f4a18aaaf.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "涤纶长丝与下游织机开工率（公历、%）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                51,
+                175,
+                427,
+                516
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/bc6efaec5dd19434871402ae915ffee4dad0ce71cf905584eba1cb9f88a18584.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "涤纶长丝开工率全年分布（农历、%）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                559,
+                188,
+                944,
+                512
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/d14a4f808a4c865636091aaa78610aec1eb72c9fef80eb7a5a875c511d66a348.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "下游织机开工率全年分布（农历、%）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                315,
+                620,
+                691,
+                942
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2 聚酯：涤纶长丝"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                66,
+                277,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                974,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "16"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                991,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2 聚酯：涤纶长丝"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                26,
+                66,
+                276,
+                107
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/350f7fa53775fe28a58d7ffc9a925db4cb0968e46d077ff80d35bb9749f89984.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "聚酯企业的涤纶长丝库存天数（公历、天）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                30,
+                170,
+                426,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/16b41230b2c6ed690780cbb79f7d5b8be1ddad6a5a6a6d8b5c46979bee2e215d.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "POY库存天数全年分布（农历、天）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                558,
+                185,
+                956,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/c484eb823ea57a597af9971bc8406456d9545407a36e64cd3ec46ea41a65a380.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FDY库存天数全年分布（农历、天）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                34,
+                618,
+                418,
+                940
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/587464c873a4b24959ba7182bd4cce695186938ffceed8efe4536322ef330e88.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "DTY库存天数全年分布（农历、天）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                550,
+                612,
+                944,
+                944
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                974,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "17"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/577a84b00248da8871fcedf582e12da2e9e1f854bc78c6524511f43ab5ee8f24.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "涤纶短纤价格及涤纶短纤单吨净利润（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                18,
+                200,
+                447,
+                538
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/73971be0826fc47ba951bc326e017c5772ed7673f069990dcd259e1e1663456b.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "0.86吨PTA +1吨涤纶短纤净利润（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                558,
+                209,
+                979,
+                544
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/0a45badc910dfb5faaf5e929f2863cd239f411c99a66ffb6cac176549031c449.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "涤纶短纤开工率（%）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                48,
+                624,
+                448,
+                940
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/5242c1637ac79b795bba8c4b4d35aa4374d93d4a6bff07748b0fc3c2367a5899.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "聚酯企业的涤纶短纤库存天数（天）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                555,
+                633,
+                955,
+                951
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2 聚酯：涤纶短纤"
+                    }
+                ]
+            },
+            "bbox": [
+                26,
+                66,
+                276,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                975,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "18"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/a2102e0f98a023ccf963987d38754b71e889e035d6c63419fc160a9aa26af33f.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "MEG、PTA价格及聚酯瓶片单吨净利润（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                38,
+                403,
+                430,
+                709
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/1902774f820881c02072dde6be88dc9018699915813ffe6c176f3dfc8658ae84.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "0.86吨PTA+1吨聚酯瓶片净利润（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                556,
+                412,
+                936,
+                716
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2 聚酯：瓶片"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                66,
+                220,
+                109
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                975,
+                222,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "19"
+                    }
+                ]
+            },
+            "bbox": [
+                966,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/223bd6eee36d0224e4e801c8548b6325cfc08cc9ad12c6e8f94d414c5379edbe.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国纯MDI、聚合MDI、TDI价格走势（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                6,
+                190,
+                462,
+                490
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/12f66f49749e77dc7a6d040e0d20e9d1d92b0b5c42588883ac7a1fc35f73e1b6.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国纯MDI价格及价差（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                516,
+                198,
+                1000,
+                496
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/8728a8aca4f1e772273d74d23b0d992e6778e87361a4872fe2997780f010402b.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国聚合MDI价格及价差（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                1,
+                609,
+                484,
+                903
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/13804821e1095cec81374b01a0740efe0a5328e4bdfed07aece7c3506b0ebe48.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国TDI价格及价差（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                515,
+                609,
+                995,
+                900
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.3 聚氨酯：MDI/TDI"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                66,
+                313,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                974,
+                234,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "20"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                991,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/576b96870f460346185cd094f3b763de186ab57c523ecef8965c8c37ff49d26f.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "己二酸价格及毛利（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                12,
+                224,
+                406,
+                501
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/1f3a54d06f44ac5542cff77ab8d412ba96fba7a0e25eabff3a754b331f599d54.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "软泡聚醚价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                519,
+                225,
+                913,
+                501
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/6df5bf77c6b685ee2085ee30dce1504f85338753a417473d969dbc836040add9.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "TPU薄膜价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                241,
+                624,
+                656,
+                912
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.3 聚氨酯：己二酸/聚醚/TPU"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                66,
+                415,
+                109
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                238,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "21"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                970,
+                988,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.4 聚烯烃：油煤气路线对比"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                388,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/1122088bbc251d11da99f4c503165b31a903ea0523a82a6f7f9a7df765024309.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "MB乙烷及NYMEX天然气价格（美元/吨，美元/百万英热）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                52,
+                207,
+                462,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/55cc5a84e269dffcab63e047e22cb38177ad50e74e12ee8c665857587bda456f.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "华东丙烷及原油价格走势（美元/吨，美元/桶）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                545,
+                209,
+                931,
+                511
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/836ccaf6a7f100ca19d6a6777f396d6b184d00e64ec3e280e0f98e3877418ca8.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "国内动力煤及原油价格走势（元/吨，美元/桶）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                45,
+                603,
+                462,
+                933
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/a6c177bc0dea31e64ece5ba7798da179b5ba3230ef280c0c5a8971394a873f4f.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "石脑油及原油价格走势（美元/吨，美元/桶）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                541,
+                616,
+                936,
+                929
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                220,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "22"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/8f7f2d26334b22d92cc899f24413749804803199ffa0dbacdbb93a326af0085d.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "MB乙烷价格及乙烷裂解制PE盈利（美元/吨，元/吨）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "煤制PE、煤制PP盈利（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                37,
+                209,
+                459,
+                531
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/aead777a3ff1689dc4f16208107b5f5e14210ec74dd376655e2eb2adfbcfc3f5.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "华东丙烷价格及PDH制PP盈利（美元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                548,
+                203,
+                969,
+                529
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/048aef0b010a7efea7b2b719c36b66a556cb1d2b93f4f740e0ccd41e030c0428.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "bbox": [
+                26,
+                622,
+                420,
+                948
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/2430601d26b7d39247b11daa52fda31470fdd3f622cf5852a5fabe58800a3971.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "石脑油制PE、石脑油制PP盈利（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                538,
+                620,
+                933,
+                944
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.4 聚烯烃：油煤气路线对比"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                64,
+                388,
+                109
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，Bloomberg，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                300,
+                998
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "23"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                988,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.4 聚烯烃：油煤气路线对比"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                388,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/6a5d4e7f2f868fdf59a52791f446f3360a7710f5c293f342a09b835fa4afbbc5.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "油煤气路线制聚乙烯盈利对比（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                20,
+                314,
+                451,
+                646
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/8d30382a1f42de4853d09f8bbc24aedafe76c7d59c8e8e282411adff4b56f931.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "油煤气路线制聚丙烯盈利对比（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                540,
+                307,
+                973,
+                648
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                281,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "24"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/66a28b705204233cf7e3956317f98f3b38e2f3f05484030bad6e7d3789795aba.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国农药市场各原药价格指数走势（点）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "草甘膦价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                34,
+                209,
+                425,
+                514
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/4695274136990e9f71cd73a59452d179e494bf11e418427aca18ff4a61a3358f.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "菊酯价格（万元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                551,
+                207,
+                929,
+                520
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/56f599745c85f37f1f8b3d2502ec563b89fb4e7588dea33d45a89d06f1d3e03e.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "bbox": [
+                16,
+                601,
+                397,
+                929
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/3f670731b1ce0a540dd5f1fd7f198c7f29e77a155d7eaeeb58944ae3f5b6d266.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "草铵膦价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                543,
+                601,
+                930,
+                929
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.5 农业：农药"
+                    }
+                ]
+            },
+            "bbox": [
+                26,
+                66,
+                220,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                237,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "25"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                968,
+                991,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/6efd802623962178a9e707496d5b18868b91839ca0e318fcdac8dc202c089306.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "尿素价格（元/吨）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "钾肥价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                20,
+                227,
+                406,
+                524
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/6a4e77ab0c92c69bdb7bcf5f39d6a62c791fffb1509700c756d192ebef2a25d7.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "磷肥价格（元/吨）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "复合肥价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                545,
+                200,
+                931,
+                516
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/db43302ec434d1c14ee2287855550e0d08616bdef301220ff22b05a3d89e1355.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "bbox": [
+                16,
+                635,
+                406,
+                922
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/12e186b9244e99e5020ef0bfc808a7901ff050f6f85ea2c7c7e21b00e42191ca.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国:山东地区:市场价(主流价):复合肥(45%S)"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                541,
+                642,
+                933,
+                922
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.5 农业：化肥"
+                    }
+                ]
+            },
+            "bbox": [
+                26,
+                66,
+                220,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，化工在线，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                300,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "26"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                968,
+                991,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.6 食品添加剂：维生素"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                333,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/d3c5b798be4c10da7a27fe7b96eaee7927b3f486250926916123fb7b8d184967.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "VA价格（元/千克）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中国:市场报价:维生素A(50万IU/g,国产)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "VD3价格（元/千克）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                12,
+                242,
+                418,
+                520
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "VE价格（元/千克）"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                670,
+                153,
+                809,
+                183
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/54909677a24e0cde372f7f97c744ddcb219907f3c14d7cd42672e7087d8bd79b.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国:市场报价:维生素E(50%,国产)"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                550,
+                246,
+                958,
+                522
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/b9bb39971d1424c61f6aaccc4d9ecddce7e0dbea0493b8dd8ac29e9e70d033c7.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国:市场报价:维生素D3(50万IU/g,国产)"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                13,
+                646,
+                426,
+                922
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/ca4c1308281c4f69220c559546470122dfb195efa77dad91347053536a9a20c2.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "VB3价格（元/千克）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中国:市场报价:烟酰胺(99%,进口"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                550,
+                651,
+                952,
+                927
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：博亚和讯，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                238,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "27"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.6 食品添加剂：氨基酸"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                66,
+                333,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/0694a0d9c54396a4feb264034b0c0055771c30f467edc4eae02952b7ac3fac0f.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "固体蛋氨酸价格（元/千克）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中国:单价:蛋氨酸(国产,25公斤/件,99%)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "赖氨酸价格（元/千克）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                15,
+                242,
+                413,
+                516
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/807b0647e9f8e4358498cf9e2fe5c720e8f7efda6b451fc8f862e92208c3a0ee.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "液体蛋氨酸价格（元/千克）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "江苏:单价:液体蛋氨酸"
+                    },
+                    {
+                        "type": "text",
+                        "content": "苏氨酸价格（元/千克）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                545,
+                240,
+                950,
+                514
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/8edcf5ec8f09b468fba0c6716fe474821a102cb9413fc458d8bffc95c5d8e325.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国：山东:单价:赖氨酸(国产，98.5%)"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                13,
+                646,
+                420,
+                920
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/dcab27ab7a6ba550af7282016c8c4dbab258a58136e74d92467ff507cd7c4c70.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "中国:单价:苏氨酸(国产,25公斤/件,99%)"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                543,
+                648,
+                945,
+                922
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：博亚和讯，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                237,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "28"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.7 磷化工：磷矿石/硫磺/黄磷/磷酸/磷酸铁/磷酸铁锂/6F"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                750,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/bdd2b16337aaf88e3964e354df6e2d5d6ada9d68f9d1d292c431eb49cbeca407.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "磷矿石、硫磺价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                19,
+                194,
+                450,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/b8202269a867600359d39255568ed1c43cdaec75960fd3ce2b57659bdf89c5b1.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "黄磷、热法磷酸价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                541,
+                185,
+                970,
+                522
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/3f0192a1a9cab644c9278afa5a6308e02d47f1f5613e2dc777e4d6a448c3fb9d.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "磷酸铁、磷酸铁锂价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                37,
+                590,
+                472,
+                916
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/f83e9134bb17ed34ad737e43a4544873627147e424799572461427591c8a47e8.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "六氟磷酸锂价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                543,
+                594,
+                927,
+                918
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                237,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "29"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                968,
+                990,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/5bd4c38c90acb7a79d4926b17206c882a5f9fbc25f23f16656a673c8436ad857.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "氨纶价格及价差（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                19,
+                372,
+                476,
+                722
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/ab4a41452370503435b2c2236b63a33077de24160280f6e8920547f304fe127d.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "我国氨纶开工率及库存（%，万吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                531,
+                390,
+                963,
+                714
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.8 化纤：氨纶"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                66,
+                220,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                238,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "30"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                970,
+                991,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.8 化纤：己内酰胺/锦纶"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                344,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/c6d23b7c3943961afcfca5645e678576ff439d3c846365d62e2f2cea1093c287.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "己内酰胺价格及毛利（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                16,
+                318,
+                452,
+                640
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/224ad5c9ce3fd10552acb3e5953347a5b28cb3458f034efe3355b987ed55aaf5.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "己内酰胺价格及价差（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                545,
+                316,
+                981,
+                642
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，中塑在线，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                300,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "31"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                970,
+                988,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/711471cd41d3ef4eba1142da1b9b6098794f49b78e5a246c7b9ee2e16204748e.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "粘胶长丝价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                9,
+                316,
+                413,
+                633
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/150908e95ef8ec6b1673ed941a47a848028d93b3b8a34aba1c273e4315ebf334.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "粘胶短纤价格及毛利（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                543,
+                307,
+                970,
+                631
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.8 化纤：粘胶长丝/短纤"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                64,
+                345,
+                107
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                238,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "32"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                968,
+                991,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/6689c2ac4697b1acae094070a35075b469f25fe4afcfac556b26327eeba7eab1.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "有机硅DMC价格及价差（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                27,
+                209,
+                484,
+                529
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/59f0218cb38b705d24eaecede8f481fe2a3018344e6274062a8a6d646a08e98b.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "107胶、硅油价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                548,
+                214,
+                959,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/9ec45151e7e78f51c180138015e403ec7905ef1e632e3c830c322ffa376f21b1.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "多晶硅价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                275,
+                635,
+                719,
+                951
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.9 新材料：有机硅/多晶硅"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                66,
+                373,
+                109
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，金联创，Wind，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                333,
+                998
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "33"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                968,
+                990,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.9 新材料：EVA/POE、PA66、碳纤维"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                529,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/ea64a78f8c43752114c1cf64ca0abab33c38a4cb7d28335fa8377d9e34195e36.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "EVA价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                31,
+                212,
+                418,
+                522
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/ecd924eff72874e5e4c88f8cde401ed86df9a68eb7cfc00d73b5090b4640fecd.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "POE价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                545,
+                203,
+                929,
+                514
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/4840710ffbf3fdf7fb04b4a8e3beb0bb911eb2987374c0c3653d6d6a67bc7cc2.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "PA66价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                16,
+                625,
+                415,
+                914
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/f3e57ff5e1a21948feb6457c7f8df8596e4e7c3ef6f4fd1c587edd9ef6672efb.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "碳纤维价格（元/千克）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                541,
+                581,
+                941,
+                912
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                238,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "34"
+                    }
+                ]
+            },
+            "bbox": [
+                970,
+                970,
+                991,
+                990
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.10 地产化工品：钛白粉/纯碱/烧碱/PVC"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                556,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/37ef919d288d06cdb004e36225e9f5e5a2d516ff9c45af418c4e95d94a7a7b55.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "钛白粉价格（元/吨）"
+                    },
+                    {
+                        "type": "text",
+                        "content": "烧碱价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                41,
+                209,
+                416,
+                518
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/4612fec1db9f4f908486eb1983c461a2a8ad3144e02f8e8371ac259ea2f23477.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "bbox": [
+                23,
+                650,
+                425,
+                933
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/84852bb51f06eca25bc68f0e8bac7f5e057ca1e99c430c0b1052c5ad8dfa00fc.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "纯碱价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                547,
+                200,
+                926,
+                525
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/1506da5a98ca1d8026a554e65e309bad796c36bc4d27b285bfa24144d2230fb3.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "PVC价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                550,
+                607,
+                947,
+                931
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                237,
+                996
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "35"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/22a0c9a50f244b1beda503e7487a84fc03a1ac3d02b4eee45849968b69ee7883.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "草酸价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                44,
+                212,
+                430,
+                527
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/4effa3ffcc7e01ed88d16e860ecf1c0e0ed88ac127884257946855ae77e9caff.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "辛醇价格及毛利（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                541,
+                212,
+                952,
+                527
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/b8555fbf8942429c66c68c8315489e3c35c6d011f5ab51f0da4b6522eff4593e.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "DMF价格及毛利（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                27,
+                620,
+                441,
+                944
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/759a5d3b633e70827eaefd1d58c35781a480c13dc5883568b99dcec8639d4009.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "醋酸价格及毛利（元/吨，元/吨）"
+                    }
+                ],
+                "chart_footnote": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：Wind，百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                541,
+                612,
+                955,
+                937
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "2.11 其他化工品"
+                    }
+                ]
+            },
+            "bbox": [
+                25,
+                64,
+                237,
+                109
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "36"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                991,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.11 其他化工品"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                25,
+                64,
+                237,
+                109
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/9dc17ec45a611cd37dcfa1926d73f6bb7a227f4782eb5913f2eed828d4f76758.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "丙烯酸价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                34,
+                207,
+                420,
+                524
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/63caf413376884cab5a17bab62ee55aa5bc34845228008e3189433b028e19f63.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "丙烯酸丁酯价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                547,
+                209,
+                934,
+                524
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/f9abc20d4595cc424797299dc4c882da0098dc0731fa7851870e277b4027c528.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "ABS价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                26,
+                620,
+                425,
+                942
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/0eef3608e9b06158c6fc55c94f78566f5da745724347903413e9c0a335eab4cb.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "MMA价格（元/吨）"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                552,
+                616,
+                950,
+                935
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                105
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "数据来源：百川盈孚，东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                20,
+                974,
+                237,
+                998
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "37"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "目录"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                27,
+                68,
+                87,
+                107
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/f45d68636ded65d35a527edece12656407bce492926f4d1483853264c7b323ff.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                70,
+                207,
+                306,
+                900
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3. 风险提示"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                406,
+                477,
+                525,
+                512
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                781,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "38"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3. 风险提示"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                27,
+                66,
+                175,
+                107
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 项目实施进度不及预期"
+                    }
+                ]
+            },
+            "bbox": [
+                38,
+                170,
+                270,
+                200
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 宏观经济增速下滑，导致需求复苏弱于预期"
+                    }
+                ]
+            },
+            "bbox": [
+                38,
+                216,
+                445,
+                246
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 地缘风险演化导致原材料价格波动"
+                    }
+                ]
+            },
+            "bbox": [
+                38,
+                262,
+                366,
+                294
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 行业产能发生重大变化"
+                    }
+                ]
+            },
+            "bbox": [
+                38,
+                309,
+                270,
+                340
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• 统计口径及计算误差"
+                    }
+                ]
+            },
+            "bbox": [
+                38,
+                355,
+                251,
+                387
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "39"
+                    }
+                ]
+            },
+            "bbox": [
+                963,
+                972,
+                990,
+                1000
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "免责声明"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                6,
+                66,
+                120,
+                107
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券股份有限公司经中国证券监督管理委员会批准，已具备证券投资咨询业务资格。"
+                    }
+                ]
+            },
+            "bbox": [
+                44,
+                138,
+                531,
+                159
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "本研究报告仅供东吴证券股份有限公司（以下简称“本公司”）的客户使用。本公司不会因接收人收到本报告而视其为客户。在任何情况下，本报告中的信息或所表述的意见并不构成对任何人的投资建议，本公司及作者不对任何人因使用本报告中的内容所导致的任何后果负任何责任。任何形式的分享证券投资收益或者分担证券投资损失的书面或口头承诺均为无效。"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                166,
+                988,
+                242
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在法律许可的情况下，东吴证券及其所属关联机构可能会持有报告中提到的公司所发行的证券并进行交易，还可能为这些公司提供投资银行服务或其他服务。"
+                    }
+                ]
+            },
+            "bbox": [
+                40,
+                250,
+                904,
+                272
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "市场有风险，投资需谨慎。本报告是基于本公司分析师认为可靠且已公开的信息，本公司力求但不保证这些信息的准确性和完整性，也不保证文中观点或陈述不会发生任何变更，在不同时期，本公司可发出与本报告所载资料、意见及推测不一致的报告。"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                279,
+                988,
+                327
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "本报告的版权归本公司所有，未经书面许可，任何机构和个人不得以任何形式翻版、复制和发布。经授权刊载、转发本报告或者摘要的，应当注明出处为东吴证券研究所，并注明本报告发布人和发布日期，提示使用本报告的风险，且不得对本报告进行有悖原意的引用、删节和修改。 未经授权或未按要求刊载、转发本报告的，应当承担相应的法律责任。本公司将保留向其追究法律责任的权利。"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                335,
+                988,
+                409
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券投资评级标准"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                12,
+                416,
+                145,
+                438
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "投资评级基于分析师对报告发布日后6至12个月内行业或公司回报潜力相对基准表现的预期（A 股市场基准为沪深 300 指数，香港市场基准为恒生指数，美国市场基准为标普 500 指数，新三板基准指数为三板成指（针对协议转让标的）或三板做市指数（针对做市转让标的）），具体如下："
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                446,
+                988,
+                496
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "公司投资评级："
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                9,
+                503,
+                95,
+                524
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "买入：预期未来6个月个股涨跌幅相对基准在15%以上；"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                531,
+                316,
+                555
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "增持：预期未来6个月个股涨跌幅相对基准介于5%与15%之间；"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                562,
+                359,
+                585
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "中性：预期未来 6个月个股涨跌幅相对基准介于-5%与5%之间；"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                592,
+                361,
+                614
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "减持：预期未来 6个月个股涨跌幅相对基准介于-15%与-5%之间；"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                622,
+                373,
+                644
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "卖出：预期未来 6个月个股涨跌幅相对基准在-15%以下。"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                651,
+                325,
+                675
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "行业投资评级："
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                9,
+                683,
+                95,
+                703
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "增持： 预期未来6个月内，行业指数相对强于基准5%以上；"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                712,
+                337,
+                733
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "中性： 预期未来6个月内，行业指数相对基准-5%与5%；"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                742,
+                325,
+                764
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "减持： 预期未来6个月内，行业指数相对弱于基准5%以上。"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                772,
+                337,
+                794
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "我们在此提醒您，不同证券研究机构采用不同的评级术语及评级标准。我们采用的是相对评级体系，表示投资的相对比重建议。投资者买入或者卖出证券的决定应当充分考虑自身特定状况，如具体投资目的、财务状况以及特定需求等，并完整理解和使用本报告内容，不应视本报告为做出投资决策的唯一因素。"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                801,
+                987,
+                851
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券研究所"
+                    }
+                ]
+            },
+            "bbox": [
+                891,
+                853,
+                988,
+                877
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "苏州工业园区星阳街5号"
+                    }
+                ]
+            },
+            "bbox": [
+                850,
+                877,
+                988,
+                901
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "邮政编码：215021"
+                    }
+                ]
+            },
+            "bbox": [
+                873,
+                901,
+                987,
+                925
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "传真：（0512）62938527"
+                    }
+                ]
+            },
+            "bbox": [
+                831,
+                925,
+                988,
+                950
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "公司网址： http://www.dwzq.com.cn"
+                    }
+                ]
+            },
+            "bbox": [
+                766,
+                950,
+                988,
+                972
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                975,
+                103
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券 财富家园"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                208,
+                468,
+                781,
+                562
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "东吴证券SOOCHOW SECURITIES"
+                    }
+                ]
+            },
+            "bbox": [
+                783,
+                50,
+                973,
+                103
+            ]
+        }
+    ]
+]

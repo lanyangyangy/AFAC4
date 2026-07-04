@@ -1,0 +1,90 @@
+# AFAC2026 赛道四 项目配置
+
+# 模型配置（阿里云百炼 Qwen 系列）
+model:
+  name: "qwen-plus"
+  api_base: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  max_tokens: 4096
+  temperature: 0.0
+  max_context_tokens: 80000  # 上下文截断上限（字符数估算）
+
+# 数据路径
+data:
+  dataset_dir: "data/raw_dataset"
+  raw_dir: "data/raw_dataset/raw"
+  questions_dir: "data/raw_dataset/questions/group_a"
+  processed_mineru_dir: "data/processed_mineru_vlm"
+  processed_pymupdf4llm_dir: "data/processed_pymupdf4llm"
+  output_dir: "output"
+
+# 检索配置
+retrieval:
+  enabled: true
+  mode: "hybrid_graphrag_bm25"
+  top_k: 24
+  max_chunk_chars: 1400
+  bm25:
+    enabled: true
+    weight: 0.2
+    top_k: 20
+    chunk_size: 600
+    chunk_overlap: 60
+    k1: 2.0
+    b: 0.3
+  graphrag:
+    enabled: true
+    weight: 0.45
+    workspace_dir: "graphrag_workspace_processed_mineru_vlm"
+    output_dir: "graphrag_workspace_processed_mineru_vlm/output"
+    top_k: 20
+    text_weight: 1.0
+    entity_weight: 0.35
+    relationship_weight: 0.25
+    include_community_reports: true
+    community_weight: 0.2
+    community_top_k: 3
+
+# Agent 配置
+agent:
+  max_rounds: 1  # baseline 先单轮
+  memory_compression: false  # baseline 先不压缩
+  compression_threshold: 100000
+
+# 评测配置
+memory:
+  enabled: false
+  snip_window: 200
+  max_snips_per_evidence: 3
+  max_snip_chars: 1800
+  max_summary_items: 4
+
+calculation:
+  enabled: false
+  timeout_seconds: 3
+  max_code_chars: 4000
+  max_context_chars: 12000
+
+evaluation:
+  token_budget: 5000000
+  answer_format:
+    mcq: "single"
+    multi: "sorted"
+    tf: "single"
+
+# 领域配置
+domains:
+  insurance:
+    name: "保险条款"
+    doc_count: 16
+  regulatory:
+    name: "监管法规"
+    doc_count: 26
+  financial_contracts:
+    name: "金融合同"
+    doc_count: 14
+  financial_reports:
+    name: "财务报表"
+    doc_count: 10
+  research:
+    name: "行业研报"
+    doc_count: 20
